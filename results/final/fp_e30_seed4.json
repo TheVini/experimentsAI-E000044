@@ -1,0 +1,15 @@
+{
+ "arm": "fp",
+ "epochs": 30,
+ "seed": 4,
+ "cfg": {
+  "lr": 0.005154480887385253,
+  "weight_decay": 0.006158944435769766,
+  "head_init_mult": 0.3427314863783964
+ },
+ "acc": 95.6438229870928,
+ "train_acc": 98.58,
+ "train_seconds": 97.14503901998978,
+ "diverged": false,
+ "final_loss": 0.07471800595521927
+}

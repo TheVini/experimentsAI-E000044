@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this experiment, please cite it as below."
+title: "E000044: Does the equivalence of a ternary and a dense CNN replicate on SVHN? Replication of E000007 on a second dataset"
+type: dataset
+authors:
+  - family-names: "Gomes de Barros"
+    given-names: "Vinicius"
+    orcid: "https://orcid.org/0009-0008-5124-9603"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+repository-code: "https://github.com/TheVini/experimentsAI-E000044"
+identifiers:
+  - type: url
+    value: "https://huggingface.co/spaces/Vigomba/experimentsAI"
+    description: "Hugging Face Space listing all published experiments"
+abstract: "The accuracy cost of ternary weights could depend on the dataset. We replicated E000007 on SVHN: a small CNN trained from scratch with dense or absmean-ternary weights, each precision tuned with 12 independent trials of 3 tuning seeds at the final length of 30 epochs, then 10 final seeds. The ternary network reached 95.93 +- 0.04% against 95.65 +- 0.06% for the dense network, a difference of +0.28 pp [0.23, 0.33] (TOST equivalence within +-1 pp, p = 2.5e-15; the 90% interval lies inside +-0.5 pp). The pre-registered equivalence therefore replicates on a second dataset, with no penalty and a small advantage for the ternary network, against a 0.7 pp penalty on CIFAR-10. Scope is one small CNN, one dataset and 30 epochs."
+keywords:
+  - "SVHN"
+  - "ternary weights"
+  - "equivalence"
+  - "replication"
